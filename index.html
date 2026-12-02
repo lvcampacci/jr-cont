@@ -1,0 +1,1060 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fa0504">
+<meta name="description" content="JR Contabilidade. Soluções contábeis, fiscais, trabalhistas e empresariais para sua empresa crescer com segurança.">
+<title>JR Contabilidade | Gestão e Soluções Contábeis</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --red:#fa0504;
+  --red-dark:#c90000;
+  --black:#070302;
+  --dark:#110e0d;
+  --gray:#77716f;
+  --light:#f4f3f2;
+  --white:#f9f9f9;
+  --border:#e8e5e4;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'DM Sans',sans-serif;
+  color:var(--black);
+  background:var(--white);
+  overflow-x:hidden;
+}
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+.container{width:min(1160px,90%);margin:auto}
+section{position:relative}
+img{max-width:100%;display:block}
+
+/* HEADER */
+header{
+  position:absolute;
+  top:0;left:0;width:100%;
+  z-index:20;
+  padding:25px 0;
+  color:var(--white);
+}
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:25px;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  font-family:'Manrope',sans-serif;
+  font-size:21px;
+  font-weight:800;
+  letter-spacing:-1px;
+}
+.logo span{color:var(--white)}
+.logo span strong{color:var(--red)}
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:30px;
+  font-size:13px;
+  color:#e2e2e2;
+}
+.nav-links a{transition:.25s}
+.nav-links a:hover{color:var(--red)}
+.nav-button{
+  background:var(--red);
+  color:white;
+  padding:13px 21px;
+  border-radius:3px;
+  font-size:12px;
+  font-weight:700;
+  transition:.3s;
+  animation:buttonPulse 2.8s infinite;
+}
+.nav-button:hover{background:var(--white);color:var(--red);transform:translateY(-3px)}
+
+/* HERO */
+.hero{
+  min-height:730px;
+  background:var(--black);
+  color:var(--white);
+  display:flex;
+  align-items:center;
+  overflow:hidden;
+  padding:150px 0 95px;
+}
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    linear-gradient(90deg,rgba(7,3,2,.97) 0%,rgba(7,3,2,.86) 45%,rgba(7,3,2,.25) 100%),
+    url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2000&q=85') center/cover;
+  opacity:.9;
+  transform:scale(1.04);
+  animation:heroZoom 16s ease-in-out infinite alternate;
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  width:520px;height:520px;
+  border:1px solid rgba(250,5,4,.4);
+  border-radius:50%;
+  right:-160px;top:100px;
+  box-shadow:0 0 0 45px rgba(250,5,4,.05),0 0 0 90px rgba(250,5,4,.03);
+  animation:orbit 24s linear infinite;
+}
+.hero-content{position:relative;z-index:2;max-width:700px}
+.eyebrow{
+  display:flex;align-items:center;gap:12px;
+  color:#ff7777;
+  font-size:11px;font-weight:700;
+  letter-spacing:3px;text-transform:uppercase;
+  margin-bottom:25px;
+}
+.eyebrow::before{
+  content:"";
+  width:35px;height:2px;
+  background:var(--red);
+  box-shadow:0 0 12px var(--red);
+  animation:linePulse 2s infinite;
+}
+.hero h1{
+  font-family:'Manrope',sans-serif;
+  font-size:clamp(42px,6.5vw,78px);
+  line-height:1.04;
+  letter-spacing:-4px;
+  max-width:720px;
+  margin-bottom:25px;
+}
+.hero h1 strong{color:var(--red);font-weight:800}
+.hero p{
+  max-width:490px;
+  color:#d0d0d3;
+  line-height:1.8;
+  font-size:15px;
+  margin-bottom:34px;
+}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:16px 24px;
+  border-radius:3px;
+  font-size:12px;font-weight:700;
+  transition:.3s;
+}
+.btn-red{
+  background:var(--red);
+  color:white;
+  box-shadow:0 0 0 0 rgba(250,5,4,.55);
+  animation:buttonPulse 2.8s infinite;
+}
+.btn-red:hover{
+  background:var(--white);
+  color:var(--red);
+  transform:translateY(-4px);
+}
+.btn-outline{border:1px solid rgba(255,255,255,.45);color:white}
+.btn-outline:hover{background:var(--white);color:var(--black)}
+.hero-note{
+  display:flex;align-items:center;gap:12px;
+  margin-top:55px;
+  color:#c9c9cc;font-size:11px;letter-spacing:1px;
+}
+.hero-note span{display:block;width:35px;height:1px;background:var(--red)}
+.hero-decoration{
+  position:absolute;
+  z-index:2;
+  right:10%;bottom:90px;
+  width:95px;height:95px;
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,.5);
+  background:var(--red);
+  display:grid;place-items:center;
+  font-family:'Manrope',sans-serif;
+  font-size:28px;font-weight:800;
+  box-shadow:0 0 0 12px rgba(250,5,4,.16);
+  animation:float 5s ease-in-out infinite,pulseRing 2.8s infinite;
+}
+
+/* SERVIÇOS EM BLOCOS */
+.service-strip{
+  background:var(--white);
+  padding:48px 0;
+  border-bottom:1px solid var(--border);
+}
+.service-strip-heading{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:25px;
+  margin-bottom:25px;
+}
+.service-strip-heading small{
+  color:var(--red);
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+.service-strip-heading h2{
+  font-family:'Manrope',sans-serif;
+  font-size:22px;
+  letter-spacing:-1px;
+}
+.service-mini-grid{
+  display:grid;
+  grid-template-columns:repeat(6,1fr);
+  gap:12px;
+}
+.service-mini{
+  min-height:92px;
+  border:1px solid var(--border);
+  padding:18px 13px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:10px;
+  transition:.3s;
+  background:var(--white);
+}
+.service-mini:hover{
+  border-color:var(--red);
+  transform:translateY(-5px);
+  box-shadow:0 12px 25px rgba(0,0,0,.06);
+}
+.service-mini i{
+  width:7px;height:7px;
+  background:var(--red);
+  border-radius:50%;
+  box-shadow:0 0 0 4px rgba(250,5,4,.1);
+  animation:dotPulse 2s infinite;
+}
+.service-mini span{font-size:12px;font-weight:700}
+
+/* INTRO */
+.intro{padding:110px 0}
+.intro-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:85px;
+  align-items:center;
+}
+.section-tag{
+  color:var(--red);
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  margin-bottom:18px;
+}
+.intro h2,.section-heading h2{
+  font-family:'Manrope',sans-serif;
+  font-size:clamp(32px,4vw,48px);
+  line-height:1.15;
+  letter-spacing:-2px;
+  margin-bottom:22px;
+}
+.intro h2 span{color:var(--red)}
+.intro p{
+  color:var(--gray);
+  font-size:14px;
+  line-height:1.9;
+  margin-bottom:17px;
+}
+.intro-image-wrap{position:relative;padding:0 0 30px 30px}
+.intro-image-wrap::before{
+  content:"";
+  position:absolute;
+  left:0;bottom:0;
+  width:75%;height:75%;
+  background:var(--red);
+}
+.intro-image{
+  position:relative;
+  width:100%;
+  height:420px;
+  object-fit:cover;
+  z-index:1;
+}
+.image-label{
+  position:absolute;
+  z-index:2;
+  right:-15px;bottom:55px;
+  background:var(--black);
+  color:white;
+  padding:20px 24px;
+  max-width:190px;
+}
+.image-label strong{
+  display:block;font-family:'Manrope',sans-serif;
+  font-size:25px;margin-bottom:5px;
+}
+.image-label small{color:#ccc;font-size:11px;line-height:1.5}
+
+/* DIFERENCIAIS */
+.highlights{
+  background:var(--black);
+  color:var(--white);
+  padding:65px 0;
+}
+.highlight-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+.highlight{
+  padding:10px 25px;
+  border-left:2px solid var(--red);
+}
+.highlight strong{
+  font-family:'Manrope',sans-serif;
+  display:block;font-size:20px;margin-bottom:9px;
+}
+.highlight p{font-size:12px;line-height:1.7;color:#aaa}
+
+/* SERVIÇOS */
+.services{padding:110px 0;background:var(--light)}
+.section-heading{max-width:650px;margin-bottom:48px}
+.section-heading p{color:var(--gray);line-height:1.8;font-size:14px}
+.service-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:17px;
+}
+.service-card{
+  background:var(--white);
+  padding:32px 29px;
+  min-height:225px;
+  position:relative;
+  overflow:hidden;
+  transition:.35s;
+  border:1px solid transparent;
+}
+.service-card::after{
+  content:"";
+  position:absolute;
+  bottom:0;left:0;
+  width:0;height:3px;
+  background:var(--red);
+  transition:.4s;
+}
+.service-card:hover{
+  transform:translateY(-7px);
+  border-color:#eee;
+  box-shadow:0 20px 40px rgba(0,0,0,.06);
+}
+.service-card:hover::after{width:100%}
+.service-number{
+  color:var(--red);
+  font-family:'Manrope',sans-serif;
+  font-weight:800;
+  font-size:12px;
+  letter-spacing:1px;
+  margin-bottom:25px;
+}
+.service-card h3{
+  font-family:'Manrope',sans-serif;
+  font-size:19px;
+  margin-bottom:12px;
+}
+.service-card p{
+  color:var(--gray);
+  font-size:13px;
+  line-height:1.75;
+}
+
+/* IMPOSTO DE RENDA 2027 */
+.ir-section{
+  padding:105px 0;
+  background:var(--white);
+  overflow:hidden;
+}
+.ir-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:65px;
+  align-items:center;
+}
+.ir-visual{
+  min-height:470px;
+  position:relative;
+  overflow:hidden;
+  background:var(--black);
+  display:flex;
+  align-items:flex-end;
+  padding:35px;
+  color:white;
+}
+.ir-visual::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    linear-gradient(0deg,rgba(7,3,2,.96) 0%,rgba(7,3,2,.18) 70%),
+    url('https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=1300&q=90') center/cover;
+  transition:transform .8s ease;
+}
+.ir-visual:hover::before{transform:scale(1.06)}
+.ir-visual::after{
+  content:"";
+  position:absolute;
+  width:180px;height:180px;
+  border:2px solid rgba(250,5,4,.8);
+  border-radius:50%;
+  top:22px;right:22px;
+  box-shadow:0 0 0 12px rgba(250,5,4,.12),0 0 35px rgba(250,5,4,.4);
+  animation:pulseRing 3s infinite;
+}
+.ir-visual-content{position:relative;z-index:2}
+.ir-visual-content small{
+  color:#ff7777;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:10px;font-weight:800;
+}
+.ir-visual-content h3{
+  font-family:'Manrope',sans-serif;
+  font-size:40px;line-height:1.1;
+  margin-top:12px;
+}
+.ir-content .section-tag{margin-bottom:15px}
+.ir-content h2{
+  font-family:'Manrope',sans-serif;
+  font-size:clamp(34px,4vw,48px);
+  line-height:1.12;
+  letter-spacing:-2px;
+  margin-bottom:20px;
+}
+.ir-content h2 span{color:var(--red)}
+.ir-content p{
+  color:var(--gray);
+  font-size:14px;
+  line-height:1.85;
+  margin-bottom:23px;
+}
+.ir-list{
+  display:grid;
+  gap:13px;
+  margin:25px 0 30px;
+}
+.ir-list-item{
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+  font-size:13px;
+  color:#45454b;
+  line-height:1.6;
+}
+.ir-check{
+  flex:none;
+  width:20px;height:20px;
+  border-radius:50%;
+  background:#ffe6e6;
+  color:var(--red);
+  display:grid;place-items:center;
+  font-size:12px;font-weight:800;
+  animation:dotPulse 2.5s infinite;
+}
+.ir-alert{
+  border-left:3px solid var(--red);
+  padding:13px 16px;
+  background:#f4f3f2;
+  color:#666;
+  font-size:11px;
+  line-height:1.7;
+  margin-bottom:25px;
+}
+
+/* PROCESSO */
+.process{padding:100px 0;background:var(--black);color:var(--white)}
+.process .section-heading p{color:#aaa}
+.process-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:25px;
+  margin-top:48px;
+}
+.process-step{border-top:1px solid #444;padding-top:23px}
+.process-step span{color:var(--red);font-family:'Manrope',sans-serif;font-size:12px;font-weight:800}
+.process-step h3{font-family:'Manrope',sans-serif;font-size:18px;margin:18px 0 10px}
+.process-step p{font-size:12px;color:#aaa;line-height:1.8}
+
+/* BANNER */
+.quote-band{
+  background:var(--red);
+  color:white;
+  padding:65px 0;
+  overflow:hidden;
+}
+.quote-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:35px;
+}
+.quote-inner h2{
+  font-family:'Manrope',sans-serif;
+  font-size:clamp(25px,3.5vw,39px);
+  line-height:1.2;
+  max-width:700px;
+  letter-spacing:-1.5px;
+}
+.quote-inner .btn{background:var(--white);color:var(--red);flex:none}
+.quote-inner .btn:hover{background:var(--black);color:white}
+
+/* CONTATO */
+.contact{padding:105px 0}
+.contact-box{
+  background:var(--light);
+  padding:65px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:35px;
+}
+.contact-box h2{
+  font-family:'Manrope',sans-serif;
+  font-size:clamp(30px,4vw,43px);
+  line-height:1.15;
+  letter-spacing:-2px;
+  max-width:600px;
+}
+.contact-box h2 span{color:var(--red)}
+.contact-box p{color:var(--gray);font-size:13px;margin-top:15px;line-height:1.7}
+.contact-box .btn{flex:none}
+
+/* FOOTER */
+footer{background:var(--black);color:var(--white);padding:55px 0 25px}
+.footer-top{
+  display:flex;
+  justify-content:space-between;
+  gap:40px;
+  padding-bottom:45px;
+}
+.footer-brand p{
+  max-width:300px;
+  color:#999;
+  font-size:12px;
+  line-height:1.8;
+  margin-top:18px;
+}
+.footer-info h4{font-family:'Manrope',sans-serif;font-size:13px;margin-bottom:17px}
+.footer-info p,.footer-info a{
+  display:block;
+  color:#aaa;
+  font-size:12px;
+  line-height:2.1;
+}
+.footer-info a:hover{color:var(--red)}
+.footer-bottom{
+  border-top:1px solid #2b2b30;
+  padding-top:22px;
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  color:#777;
+  font-size:10px;
+}
+
+/* BOTÃO VOLTAR AO TOPO */
+.back-top{
+  position:fixed;
+  right:22px;bottom:22px;
+  width:43px;height:43px;
+  border:0;
+  background:var(--red);
+  color:white;
+  cursor:pointer;
+  z-index:30;
+  opacity:0;pointer-events:none;
+  transform:translateY(10px);
+  transition:.3s;
+}
+.back-top.visible{opacity:1;pointer-events:auto;transform:translateY(0)}
+.back-top:hover{background:var(--black)}
+
+/* ANIMAÇÕES */
+.reveal{
+  opacity:0;
+  transform:translateY(25px);
+  transition:opacity .75s ease,transform .75s ease;
+}
+.reveal.show{opacity:1;transform:translateY(0)}
+
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-13px)}
+}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes heroZoom{
+  from{transform:scale(1.04)}
+  to{transform:scale(1.12)}
+}
+@keyframes buttonPulse{
+  0%{box-shadow:0 0 0 0 rgba(250,5,4,.4)}
+  70%{box-shadow:0 0 0 11px rgba(250,5,4,0)}
+  100%{box-shadow:0 0 0 0 rgba(250,5,4,0)}
+}
+@keyframes pulseRing{
+  0%{box-shadow:0 0 0 0 rgba(250,5,4,.35),0 0 25px rgba(250,5,4,.2)}
+  70%{box-shadow:0 0 0 18px rgba(250,5,4,0),0 0 35px rgba(250,5,4,.35)}
+  100%{box-shadow:0 0 0 0 rgba(250,5,4,0),0 0 25px rgba(250,5,4,.2)}
+}
+@keyframes dotPulse{
+  0%,100%{box-shadow:0 0 0 3px rgba(250,5,4,.10)}
+  50%{box-shadow:0 0 0 7px rgba(250,5,4,.04)}
+}
+@keyframes linePulse{
+  0%,100%{opacity:1}
+  50%{opacity:.35}
+}
+
+/* RESPONSIVO */
+@media(max-width:900px){
+  .nav-links{gap:15px}
+  .service-mini-grid{grid-template-columns:repeat(3,1fr)}
+  .intro-grid,.ir-grid{gap:40px}
+  .process-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-box{padding:40px}
+}
+@media(max-width:680px){
+  header{padding:18px 0}
+  .nav-links{display:none}
+  .logo{font-size:18px}
+  .nav-button{padding:12px 14px;font-size:10px}
+  .hero{min-height:690px;padding:130px 0 85px}
+  .hero h1{letter-spacing:-2px;font-size:47px}
+  .hero p{font-size:13px}
+  .hero-decoration{width:65px;height:65px;font-size:20px;right:8%;bottom:35px}
+  .service-strip{padding:35px 0}
+  .service-strip-heading{display:block}
+  .service-strip-heading h2{margin-top:8px;font-size:20px}
+  .service-mini-grid{grid-template-columns:repeat(2,1fr);gap:8px}
+  .service-mini{min-height:75px;padding:13px}
+  .service-mini span{font-size:11px}
+  .intro,.services,.ir-section,.process,.contact{padding:75px 0}
+  .intro-grid,.ir-grid{grid-template-columns:1fr}
+  .intro-image{height:330px}
+  .image-label{right:-5px;bottom:45px}
+  .highlight-grid{grid-template-columns:1fr;gap:25px}
+  .service-grid{grid-template-columns:1fr}
+  .service-card{min-height:unset}
+  .ir-visual{min-height:370px}
+  .ir-visual::after{width:125px;height:125px}
+  .ir-visual-content h3{font-size:34px}
+  .process-grid{grid-template-columns:1fr;gap:30px}
+  .quote-inner{display:block}
+  .quote-inner .btn{margin-top:25px}
+  .contact-box{display:block;padding:32px 25px}
+  .contact-box .btn{margin-top:25px}
+  .footer-top{display:grid;grid-template-columns:1fr 1fr}
+  .footer-brand{grid-column:1/-1}
+  .footer-bottom{display:block;line-height:2}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    scroll-behavior:auto!important;
+    transition-duration:.01ms!important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#inicio" class="logo">
+      <span><strong>JR</strong> CONTABILIDADE</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">A empresa</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#imposto">Imposto de Renda</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <a class="nav-button" href="https://wa.me/55SEUNUMEROAQUI" target="_blank">
+      FALE CONOSCO ↗
+    </a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">Contabilidade estratégica</div>
+
+      <h1>
+        Mais clareza para
+        <strong>decidir.</strong><br>
+        Mais segurança para
+        crescer.
+      </h1>
+
+      <p>
+        Soluções contábeis e empresariais para quem busca organização,
+        tranquilidade e uma gestão preparada para os próximos desafios.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-red" href="https://wa.me/55SEUNUMEROAQUI" target="_blank">
+          CONVERSE COM A JR ↗
+        </a>
+        <a class="btn btn-outline" href="#servicos">
+          CONHEÇA OS SERVIÇOS
+        </a>
+      </div>
+
+      <div class="hero-note">
+        <span></span>
+        CONTABILIDADE QUE ACOMPANHA A EVOLUÇÃO DO SEU NEGÓCIO
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-decoration">JR</div>
+</section>
+
+<!-- SERVIÇOS EM BLOCOS -->
+<section class="service-strip">
+  <div class="container">
+    <div class="service-strip-heading">
+      <small>O que fazemos</small>
+      <h2>Suporte para cada etapa da sua empresa.</h2>
+    </div>
+
+    <div class="service-mini-grid">
+      <div class="service-mini"><i></i><span>Consultoria</span></div>
+      <div class="service-mini"><i></i><span>Gestão empresarial</span></div>
+      <div class="service-mini"><i></i><span>Contábil</span></div>
+      <div class="service-mini"><i></i><span>Fiscal</span></div>
+      <div class="service-mini"><i></i><span>Departamento pessoal</span></div>
+      <div class="service-mini"><i></i><span>Regularização</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="intro" id="sobre">
+  <div class="container intro-grid">
+    <div class="reveal">
+      <div class="section-tag">JR Contabilidade</div>
+      <h2>Seu negócio merece uma contabilidade que <span>olha para frente.</span></h2>
+
+      <p>
+        Administrar uma empresa envolve decisões importantes todos os dias.
+        Ter informações organizadas e acompanhamento contábil faz diferença
+        na rotina e no planejamento do negócio.
+      </p>
+
+      <p>
+        A JR Contabilidade oferece suporte nas áreas contábil, fiscal e
+        trabalhista, além de orientação para questões empresariais e
+        regularização.
+      </p>
+
+      <a class="btn btn-red" href="https://wa.me/55SEUNUMEROAQUI" target="_blank">
+        CONHEÇA NOSSAS SOLUÇÕES ↗
+      </a>
+    </div>
+
+    <div class="intro-image-wrap reveal">
+      <img class="intro-image"
+        src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1100&q=85"
+        alt="Profissionais reunidos em ambiente de trabalho">
+      <div class="image-label">
+        <strong>JR</strong>
+        <small>Organização, orientação e parceria para sua empresa.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section class="highlights">
+  <div class="container highlight-grid">
+    <div class="highlight reveal">
+      <strong>Visão empresarial</strong>
+      <p>Informações que ajudam a compreender melhor a realidade do negócio.</p>
+    </div>
+    <div class="highlight reveal">
+      <strong>Rotina organizada</strong>
+      <p>Acompanhamento das obrigações contábeis, fiscais e trabalhistas.</p>
+    </div>
+    <div class="highlight reveal">
+      <strong>Orientação próxima</strong>
+      <p>Suporte para tomar decisões com mais clareza e planejamento.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="services" id="servicos">
+  <div class="container">
+    <div class="section-heading reveal">
+      <div class="section-tag">Nossas soluções</div>
+      <h2>O suporte que sua empresa precisa, em um só lugar.</h2>
+      <p>
+        Serviços para manter a empresa em dia, organizar processos e
+        apoiar o crescimento com mais segurança.
+      </p>
+    </div>
+
+    <div class="service-grid">
+      <article class="service-card reveal">
+        <div class="service-number">01 / CONTÁBIL</div>
+        <h3>Contabilidade</h3>
+        <p>Escrituração, demonstrações contábeis e informações para acompanhar a saúde financeira da empresa.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-number">02 / FISCAL</div>
+        <h3>Gestão fiscal</h3>
+        <p>Apuração de tributos, obrigações acessórias e acompanhamento das responsabilidades fiscais.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-number">03 / PESSOAL</div>
+        <h3>Departamento pessoal</h3>
+        <p>Folha de pagamento, admissões, férias, rescisões e rotinas trabalhistas.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-number">04 / EMPRESARIAL</div>
+        <h3>Abertura de empresas</h3>
+        <p>Orientação e suporte nos procedimentos para formalizar e estruturar seu negócio.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-number">05 / CONSULTORIA</div>
+        <h3>Consultoria empresarial</h3>
+        <p>Apoio na análise de questões contábeis, fiscais e administrativas da empresa.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-number">06 / REGULARIZAÇÃO</div>
+        <h3>Regularização de CNPJ</h3>
+        <p>Verificação de pendências e orientação para regularizar a situação cadastral e fiscal.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- IMPOSTO DE RENDA 2027 -->
+<section class="ir-section" id="imposto">
+  <div class="container ir-grid">
+
+    <div class="ir-visual reveal">
+      <div class="ir-visual-content">
+        <small>Prepare-se com antecedência</small>
+        <h3>Imposto de Renda<br>2027</h3>
+      </div>
+    </div>
+
+    <div class="ir-content reveal">
+      <div class="section-tag">Pessoa física</div>
+      <h2>Imposto de Renda <span>2027:</span> comece a se organizar agora.</h2>
+
+      <p>
+        A declaração de 2027 será referente aos rendimentos e às movimentações
+        realizados ao longo de 2026. Antecipar a organização dos documentos
+        ajuda a evitar esquecimentos e inconsistências.
+      </p>
+
+      <div class="ir-list">
+        <div class="ir-list-item">
+          <span class="ir-check">✓</span>
+          <span>Organize informes de rendimentos, salários e aplicações financeiras.</span>
+        </div>
+
+        <div class="ir-list-item">
+          <span class="ir-check">✓</span>
+          <span>Separe comprovantes de despesas médicas, educação e dependentes.</span>
+        </div>
+
+        <div class="ir-list-item">
+          <span class="ir-check">✓</span>
+          <span>Reúna informações sobre imóveis, veículos, investimentos e outros bens.</span>
+        </div>
+
+        <div class="ir-list-item">
+          <span class="ir-check">✓</span>
+          <span>Verifique rendimentos recebidos e possíveis situações de obrigatoriedade.</span>
+        </div>
+      </div>
+
+      <div class="ir-alert">
+        A declaração do exercício de 2027 considera o ano-calendário de 2026.
+        Os prazos e critérios específicos devem ser conferidos após a publicação
+        das regras oficiais da Receita Federal.
+      </div>
+
+      <a class="btn btn-red" href="https://wa.me/55SEUNUMEROAQUI" target="_blank">
+        QUERO ME PREPARAR PARA 2027 ↗
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROCESSO -->
+<section class="process">
+  <div class="container">
+    <div class="section-heading reveal">
+      <div class="section-tag">Como podemos ajudar</div>
+      <h2>Uma parceria que começa entendendo sua necessidade.</h2>
+      <p>
+        Cada empresa tem sua realidade. O atendimento começa pela compreensão
+        do cenário e das demandas do negócio.
+      </p>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-step reveal">
+        <span>01</span>
+        <h3>Entendimento</h3>
+        <p>Conhecemos sua empresa, sua atividade e suas necessidades.</p>
+      </div>
+
+      <div class="process-step reveal">
+        <span>02</span>
+        <h3>Análise</h3>
+        <p>Avaliamos as demandas contábeis, fiscais e empresariais.</p>
+      </div>
+
+      <div class="process-step reveal">
+        <span>03</span>
+        <h3>Organização</h3>
+        <p>Definimos os serviços e os procedimentos necessários.</p>
+      </div>
+
+      <div class="process-step reveal">
+        <span>04</span>
+        <h3>Acompanhamento</h3>
+        <p>Suporte para manter as rotinas e obrigações em ordem.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHAMADA -->
+<section class="quote-band">
+  <div class="container quote-inner">
+    <h2>Boas decisões começam com informações claras e uma gestão bem organizada.</h2>
+    <a class="btn" href="https://wa.me/55SEUNUMEROAQUI" target="_blank">
+      FALE COM A JR ↗
+    </a>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contact" id="contato">
+  <div class="container">
+    <div class="contact-box reveal">
+      <div>
+        <div class="section-tag">Vamos conversar?</div>
+        <h2>O próximo passo da sua empresa pode começar com a <span>JR Contabilidade.</span></h2>
+        <p>Entre em contato e conheça as soluções contábeis para o seu negócio.</p>
+      </div>
+
+      <a class="btn btn-red" href="https://wa.me/55SEUNUMEROAQUI" target="_blank">
+        INICIAR CONVERSA ↗
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- RODAPÉ -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <a href="#inicio" class="logo">
+          <span><strong>JR</strong> CONTABILIDADE</span>
+        </a>
+        <p>
+          Soluções contábeis e empresariais para organizar sua gestão
+          e acompanhar o desenvolvimento do seu negócio.
+        </p>
+      </div>
+
+      <div class="footer-info">
+        <h4>Navegação</h4>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">A empresa</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#imposto">Imposto de Renda</a>
+      </div>
+
+      <div class="footer-info">
+        <h4>Contato</h4>
+        <a href="https://wa.me/55SEUNUMEROAQUI" target="_blank">WhatsApp</a>
+        <a href="#contato">Solicite atendimento</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 JR Contabilidade. Todos os direitos reservados.</span>
+      <span>Contabilidade e gestão empresarial.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Voltar ao topo">↑</button>
+
+<script>
+// Animação de entrada dos elementos
+const revealObserver = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+},{threshold:0.12});
+
+document.querySelectorAll('.reveal').forEach(element=>{
+  revealObserver.observe(element);
+});
+
+// Botão voltar ao topo
+const backTop = document.getElementById('backTop');
+
+window.addEventListener('scroll',()=>{
+  if(window.scrollY > 500){
+    backTop.classList.add('visible');
+  }else{
+    backTop.classList.remove('visible');
+  }
+});
+
+backTop.addEventListener('click',()=>{
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+</script>
+
+</body>
+</html>
